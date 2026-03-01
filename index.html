@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jagdish Motor Driving School Narhe | Best Driving School in Pune</title>
+<meta name="description" content="Jagdish Motor Driving School in Narhe, Pune. 1300+ 5-star reviews. Patient instructors, modern cars, guaranteed RTO support. Book your trial lesson today.">
+<meta name="keywords" content="best driving school in Narhe, car training near Zeal College, Jagdish Driving School fees, driving school Pune, RTO license Narhe">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --red: #E63946;
+    --navy: #1D3557;
+    --blue: #457B9D;
+    --light: #F1FAEE;
+    --white: #ffffff;
+    --dark: #0d1b2a;
+    --glass: rgba(255,255,255,0.08);
+    --glass-border: rgba(255,255,255,0.15);
+    --shadow: 0 20px 60px rgba(0,0,0,0.12);
+    --shadow-red: 0 10px 40px rgba(230,57,70,0.3);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--light);
+    color: var(--navy);
+    overflow-x: hidden;
+  }
+
+  /* ===== SCROLL PROGRESS CAR ===== */
+  #scroll-road {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: rgba(29,53,87,0.15);
+    z-index: 9999;
+  }
+  #scroll-progress {
+    height: 100%;
+    background: linear-gradient(90deg, var(--red), #ff6b6b);
+    width: 0%;
+    transition: width 0.1s linear;
+    border-radius: 0 3px 3px 0;
+  }
+
+  /* ===== NAVBAR ===== */
+  nav {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    z-index: 1000;
+    padding: 16px 28px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    background: rgba(241,250,238,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  nav.scrolled {
+    background: rgba(29,53,87,0.95);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.2);
+    border-color: rgba(255,255,255,0.1);
+  }
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+  .nav-logo-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--red);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+  }
+  .nav-logo-text {
+    font-family: 'Russo One', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: var(--white);
+    line-height: 1.2;
+  }
+  .nav-logo-text span { color: var(--red); font-size: 11px; font-weight: 400; display: block; letter-spacing: 2px; text-transform: uppercase; }
+  .nav-links { display: flex; align-items: center; gap: 8px; }
+  .nav-links a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 10px;
+    transition: all 0.3s;
+  }
+  .nav-links a:hover { background: rgba(255,255,255,0.1); color: white; }
+  .btn-nav {
+    background: var(--red);
+    color: white !important;
+    padding: 10px 22px !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    box-shadow: var(--shadow-red);
+    transition: transform 0.3s, box-shadow 0.3s !important;
+  }
+  .btn-nav:hover { transform: scale(1.05) !important; box-shadow: 0 15px 50px rgba(230,57,70,0.5) !important; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
+  .hamburger span { width: 24px; height: 2px; background: white; border-radius: 2px; transition: all 0.3s; }
+
+  /* ===== HERO ===== */
+  #hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--navy) 0%, #0d1b2a 50%, #1a2d4a 100%);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 140px 80px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg-grid {
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(rgba(69,123,157,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(69,123,157,0.07) 1px, transparent 1px);
+    background-size: 60px 60px;
+    animation: gridMove 20s linear infinite;
+  }
+  @keyframes gridMove { 0% { transform: translateY(0); } 100% { transform: translateY(60px); } }
+  
+  .hero-glow-1 {
+    position: absolute;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(230,57,70,0.15), transparent 70%);
+    top: -100px; right: -100px;
+    animation: pulse-glow 4s ease-in-out infinite;
+  }
+  .hero-glow-2 {
+    position: absolute;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(69,123,157,0.1), transparent 70%);
+    bottom: -100px; left: 200px;
+    animation: pulse-glow 6s ease-in-out infinite reverse;
+  }
+  @keyframes pulse-glow { 0%,100% { transform: scale(1); opacity: 0.8; } 50% { transform: scale(1.2); opacity: 1; } }
+
+  .hero-left { position: relative; z-index: 2; }
+  
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(230,57,70,0.15);
+    border: 1px solid rgba(230,57,70,0.3);
+    border-radius: 50px;
+    padding: 8px 18px;
+    margin-bottom: 32px;
+    animation: fadeInUp 0.8s ease both;
+  }
+  .hero-badge span { font-size: 12px; font-weight: 600; color: #ff8a93; text-transform: uppercase; letter-spacing: 1.5px; }
+  .badge-dot { width: 8px; height: 8px; background: var(--red); border-radius: 50%; animation: blink 1.5s ease infinite; }
+  @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+  .hero-h1 {
+    font-family: 'Russo One', sans-serif;
+    font-weight: 900;
+    font-size: clamp(38px, 5vw, 72px);
+    color: white;
+    line-height: 1.05;
+    margin-bottom: 24px;
+    animation: fadeInUp 0.8s 0.15s ease both;
+  }
+  .hero-h1 .accent { color: var(--red); position: relative; }
+  .hero-h1 .accent::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--red);
+    border-radius: 2px;
+    animation: lineGrow 1s 1s ease both;
+    transform-origin: left;
+  }
+  @keyframes lineGrow { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+
+  .hero-sub {
+    font-size: 18px;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.7;
+    margin-bottom: 48px;
+    max-width: 500px;
+    animation: fadeInUp 0.8s 0.3s ease both;
+  }
+
+  .hero-ctas {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    animation: fadeInUp 0.8s 0.45s ease both;
+  }
+  .btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 16px 32px;
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 16px;
+    box-shadow: 0 10px 40px rgba(37,211,102,0.4);
+    animation: whatsappPulse 2s ease infinite;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .btn-whatsapp:hover { transform: scale(1.05); box-shadow: 0 16px 50px rgba(37,211,102,0.6); animation: none; }
+  @keyframes whatsappPulse {
+    0%,100% { box-shadow: 0 10px 40px rgba(37,211,102,0.4); }
+    50% { box-shadow: 0 10px 60px rgba(37,211,102,0.7), 0 0 0 8px rgba(37,211,102,0.1); }
+  }
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    color: white;
+    text-decoration: none;
+    padding: 16px 32px;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 16px;
+    border: 2px solid rgba(255,255,255,0.2);
+    transition: all 0.3s;
+  }
+  .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: white; transform: scale(1.05); }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin-top: 56px;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    overflow: hidden;
+    max-width: 480px;
+    animation: fadeInUp 0.8s 0.6s ease both;
+  }
+  .hero-stat {
+    padding: 20px 16px;
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.03);
+  }
+  .hero-stat:last-child { border-right: none; }
+  .hero-stat-num { font-family: 'Russo One', sans-serif; font-weight: 900; font-size: 26px; color: white; line-height: 1; }
+  .hero-stat-num span { color: var(--red); }
+  .hero-stat-label { font-size: 10px; color: rgba(255,255,255,0.45); text-transform: uppercase; letter-spacing: 1px; margin-top: 6px; }
+
+  .hero-right {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeInRight 1s 0.3s ease both;
+  }
+  .hero-img-container {
+    position: relative;
+    width: 100%;
+    max-width: 540px;
+  }
+  .hero-car-visual {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(135deg, #1a3a5c, #2d5a8e);
+    border-radius: 28px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+  }
+  .car-road-scene {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .road-svg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    opacity: 0.4;
+  }
+  .car-3d {
+    font-size: 120px;
+    animation: carFloat 3s ease-in-out infinite;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.5));
+    position: relative;
+    z-index: 2;
+  }
+  @keyframes carFloat { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-12px) rotate(2deg); } }
+  
+  .speed-lines {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+  .speed-line {
+    position: absolute;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    border-radius: 2px;
+    animation: speedLine 1.5s linear infinite;
+  }
+  @keyframes speedLine { 0% { transform: translateX(-200%); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateX(200%); opacity: 0; } }
+
+  .hero-glass-card {
+    position: absolute;
+    bottom: -20px;
+    left: -30px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 20px 24px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    animation: cardFloat 4s ease-in-out infinite;
+  }
+  @keyframes cardFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  .glass-rating { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .stars { color: #FFB800; font-size: 16px; letter-spacing: 2px; }
+  .rating-num { font-family: 'Russo One', sans-serif; font-weight: 900; font-size: 24px; color: white; }
+  .glass-sub { font-size: 12px; color: rgba(255,255,255,0.6); }
+
+  .hero-glass-card-2 {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    background: rgba(230,57,70,0.15);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(230,57,70,0.3);
+    border-radius: 16px;
+    padding: 16px 20px;
+    animation: cardFloat 3s ease-in-out infinite reverse;
+  }
+  .card2-num { font-family: 'Russo One', sans-serif; font-weight: 900; font-size: 28px; color: white; }
+  .card2-sub { font-size: 11px; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 1px; }
+
+  /* ===== TRUST BAR ===== */
+  #trust-bar {
+    background: var(--navy);
+    padding: 18px 0;
+    overflow: hidden;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .marquee-track {
+    display: flex;
+    gap: 0;
+    animation: marquee 25s linear infinite;
+    white-space: nowrap;
+  }
+  .marquee-track:hover { animation-play-state: paused; }
+  @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+  .marquee-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 36px;
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.6);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    flex-shrink: 0;
+  }
+  .marquee-item .dot { width: 6px; height: 6px; background: var(--red); border-radius: 50%; }
+  .marquee-star { color: #FFB800; }
+
+  /* ===== SECTION WRAPPER ===== */
+  .section { padding: 100px 80px; }
+  .section-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--red);
+    margin-bottom: 16px;
+  }
+  .section-tag::before { content: ''; width: 24px; height: 2px; background: var(--red); border-radius: 2px; }
+  .section-title {
+    font-family: 'Russo One', sans-serif;
+    font-weight: 800;
+    font-size: clamp(32px, 4vw, 52px);
+    color: var(--navy);
+    line-height: 1.1;
+    margin-bottom: 20px;
+  }
+  .section-sub { font-size: 17px; color: #5a6a7a; line-height: 1.7; max-width: 600px; }
+
+  /* ===== WHY US ===== */
+  #why {
+    background: linear-gradient(180deg, #F1FAEE 0%, #e8f4ff 100%);
+  }
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-top: 60px;
+    align-items: center;
+  }
+  .why-cards { display: grid; gap: 20px; }
+  .why-card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    border: 1px solid rgba(0,0,0,0.04);
+    transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  .why-card.visible { opacity: 1; transform: translateX(0); }
+  .why-card:hover { transform: translateY(-4px) !important; box-shadow: 0 20px 60px rgba(0,0,0,0.1); border-color: rgba(230,57,70,0.2); }
+  .why-icon {
+    width: 52px; height: 52px;
+    background: linear-gradient(135deg, var(--red), #ff6b6b);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+    box-shadow: 0 8px 24px rgba(230,57,70,0.3);
+  }
+  .why-card h3 { font-family: 'Russo One', sans-serif; font-weight: 700; font-size: 17px; margin-bottom: 6px; color: var(--navy); }
+  .why-card p { font-size: 14px; color: #6b7a8d; line-height: 1.6; }
+
+  .why-visual {
+    background: linear-gradient(135deg, var(--navy), #0d1b2a);
+    border-radius: 28px;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateX(30px);
+    transition: all 0.8s ease;
+  }
+  .why-visual.visible { opacity: 1; transform: translateX(0); }
+  .why-visual::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 250px; height: 250px;
+    background: radial-gradient(circle, rgba(230,57,70,0.15), transparent 70%);
+    border-radius: 50%;
+  }
+  .big-stat {
+    text-align: center;
+    padding: 28px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .big-stat-num {
+    font-family: 'Russo One', sans-serif;
+    font-weight: 900;
+    font-size: 64px;
+    color: white;
+    line-height: 1;
+  }
+  .big-stat-num span { color: var(--red); }
+  .big-stat-label { font-size: 14px; color: rgba(255,255,255,0.5); margin-top: 8px; text-transform: uppercase; letter-spacing: 2px; }
+  .mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .mini-stat {
+    background: rgba(255,255,255,0.05);
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid rgba(255,255,255,0.06);
+    text-align: center;
+  }
+  .mini-stat-num { font-family: 'Russo One', sans-serif; font-weight: 800; font-size: 28px; color: white; }
+  .mini-stat-num span { color: var(--red); }
+  .mini-stat-label { font-size: 12px; color: rgba(255,255,255,0.45); margin-top: 4px; }
+
+  /* ===== INSTRUCTORS ===== */
+  #instructors {
+    background: var(--navy);
+    position: relative;
+    overflow: hidden;
+  }
+  #instructors::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(rgba(69,123,157,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(69,123,157,0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  #instructors .section-title { color: white; }
+  #instructors .section-sub { color: rgba(255,255,255,0.5); }
+  .instructors-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 60px;
+  }
+  .instructor-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 28px;
+    padding: 40px;
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+    transition: all 0.4s ease;
+    opacity: 0;
+    transform: translateY(30px);
+    position: relative;
+    overflow: hidden;
+  }
+  .instructor-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--red), #ff8a93);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+  }
+  .instructor-card:hover::before { transform: scaleX(1); }
+  .instructor-card.visible { opacity: 1; transform: translateY(0); }
+  .instructor-card:hover { background: rgba(255,255,255,0.08); transform: translateY(-6px); box-shadow: 0 30px 80px rgba(0,0,0,0.3); }
+  .instructor-avatar {
+    width: 90px; height: 90px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    flex-shrink: 0;
+    position: relative;
+  }
+  .instructor-avatar::after {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    border-radius: 23px;
+    border: 2px solid var(--red);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .instructor-card:hover .instructor-avatar::after { opacity: 1; }
+  .avatar-datta { background: linear-gradient(135deg, #1a3a5c, #2d5a8e); }
+  .avatar-arjun { background: linear-gradient(135deg, #3d1a1a, #7a2d2d); }
+  .instructor-name { font-family: 'Russo One', sans-serif; font-weight: 800; font-size: 22px; color: white; margin-bottom: 4px; }
+  .instructor-role { font-size: 12px; color: var(--red); text-transform: uppercase; letter-spacing: 2px; font-weight: 600; margin-bottom: 16px; }
+  .instructor-quote { font-size: 15px; color: rgba(255,255,255,0.65); line-height: 1.7; font-style: italic; margin-bottom: 20px; }
+  .instructor-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 50px;
+    background: rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.6);
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+
+  /* ===== TOGGLE SECTION ===== */
+  #services-toggle {
+    background: var(--light);
+    padding: 80px;
+  }
+  .toggle-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 60px;
+  }
+  .toggle-label { font-weight: 600; font-size: 15px; color: #5a6a7a; transition: color 0.3s; }
+  .toggle-label.active { color: var(--navy); font-weight: 700; }
+  .toggle-switch {
+    width: 64px;
+    height: 34px;
+    background: var(--navy);
+    border-radius: 17px;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.3s;
+    flex-shrink: 0;
+    border: 2px solid rgba(255,255,255,0.1);
+    box-shadow: inset 0 2px 8px rgba(0,0,0,0.2);
+  }
+  .toggle-thumb {
+    position: absolute;
+    width: 26px; height: 26px;
+    background: white;
+    border-radius: 50%;
+    top: 2px; left: 2px;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+  .toggle-switch.toggled { background: var(--red); }
+  .toggle-switch.toggled .toggle-thumb { transform: translateX(30px); }
+  
+  .services-content { display: none; }
+  .services-content.active { display: block; }
+
+  /* ===== PRICING BENTO ===== */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+    align-items: stretch;
+  }
+  .pricing-card {
+    background: white;
+    border-radius: 24px;
+    padding: 36px;
+    border: 1px solid rgba(0,0,0,0.06);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(40px);
+    display: flex;
+    flex-direction: column;
+  }
+  .pricing-card .plan-features { flex: 1; }
+  .pricing-card.visible { opacity: 1; transform: translateY(0); }
+  .pricing-card:hover { transform: translateY(-8px); box-shadow: 0 30px 80px rgba(0,0,0,0.12); }
+  .pricing-card.popular {
+    background: linear-gradient(135deg, var(--navy), #0d1b2a);
+    border-color: transparent;
+    color: white;
+    box-shadow: 0 20px 60px rgba(29,53,87,0.35);
+  }
+  .pricing-card.popular.visible { transform: translateY(0); }
+  .pricing-card.popular:hover { transform: translateY(-8px); box-shadow: 0 40px 100px rgba(29,53,87,0.4); }
+  .popular-badge {
+    position: absolute;
+    top: 20px; right: 20px;
+    background: var(--red);
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 5px 12px;
+    border-radius: 50px;
+    box-shadow: 0 4px 16px rgba(230,57,70,0.4);
+  }
+  .pricing-card.popular::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--red), #ff8a93);
+    border-radius: 24px 24px 0 0;
+  }
+  .plan-icon { font-size: 36px; margin-bottom: 16px; }
+  .plan-name { font-family: 'Russo One', sans-serif; font-weight: 800; font-size: 20px; margin-bottom: 6px; }
+  .pricing-card:not(.popular) .plan-name { color: var(--navy); }
+  .pricing-card.popular .plan-name { color: white; }
+  .plan-duration { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; margin-bottom: 24px; }
+  .pricing-card:not(.popular) .plan-duration { color: var(--red); }
+  .pricing-card.popular .plan-duration { color: rgba(255,255,255,0.5); }
+  .plan-price { font-family: 'Russo One', sans-serif; font-weight: 900; font-size: 42px; margin-bottom: 6px; }
+  .pricing-card:not(.popular) .plan-price { color: var(--navy); }
+  .pricing-card.popular .plan-price { color: white; }
+  .plan-price span { font-size: 18px; font-weight: 600; }
+  .plan-price-sub { font-size: 12px; margin-bottom: 28px; }
+  .pricing-card:not(.popular) .plan-price-sub { color: #8a9aaa; }
+  .pricing-card.popular .plan-price-sub { color: rgba(255,255,255,0.45); }
+  .plan-features { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+  .plan-features li { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+  .pricing-card:not(.popular) .plan-features li { color: #5a6a7a; }
+  .pricing-card.popular .plan-features li { color: rgba(255,255,255,0.75); }
+  .feature-check { color: #25D366; font-size: 16px; font-weight: 700; flex-shrink: 0; }
+  .btn-plan {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    border: none;
+  }
+  .btn-plan-outline {
+    background: transparent;
+    border: 2px solid rgba(29,53,87,0.15);
+    color: var(--navy);
+  }
+  .btn-plan-outline:hover { background: var(--navy); color: white; border-color: var(--navy); transform: scale(1.02); }
+  .btn-plan-solid {
+    background: linear-gradient(135deg, var(--red), #ff6b6b);
+    color: white;
+    box-shadow: 0 8px 30px rgba(230,57,70,0.4);
+  }
+  .btn-plan-solid:hover { transform: scale(1.05); box-shadow: 0 12px 40px rgba(230,57,70,0.6); }
+
+  /* ===== RTO TIMELINE ===== */
+  #rto-timeline {
+    background: linear-gradient(135deg, #0d1b2a, var(--navy));
+    position: relative;
+    overflow: hidden;
+  }
+  #rto-timeline .section-title { color: white; }
+  #rto-timeline .section-sub { color: rgba(255,255,255,0.5); }
+  .timeline {
+    position: relative;
+    margin-top: 60px;
+  }
+  .timeline-line {
+    position: absolute;
+    left: 40px;
+    top: 0; bottom: 0;
+    width: 2px;
+    background: rgba(255,255,255,0.08);
+  }
+  .timeline-progress {
+    position: absolute;
+    left: 40px;
+    top: 0;
+    width: 2px;
+    height: 0%;
+    background: linear-gradient(180deg, var(--red), #ff6b6b);
+    transition: height 1.5s ease;
+  }
+  .timeline-item {
+    display: flex;
+    gap: 36px;
+    align-items: flex-start;
+    padding: 0 0 44px 0;
+    opacity: 0;
+    transform: translateX(20px);
+    transition: all 0.5s ease;
+  }
+  .timeline-item.visible { opacity: 1; transform: translateX(0); }
+  .timeline-dot {
+    width: 80px;
+    height: 80px;
+    background: rgba(255,255,255,0.05);
+    border: 2px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    flex-shrink: 0;
+    position: relative;
+    transition: all 0.4s;
+  }
+  .timeline-item:hover .timeline-dot { background: rgba(230,57,70,0.2); border-color: var(--red); transform: scale(1.1); }
+  .timeline-step { position: absolute; top: -10px; right: -10px; width: 24px; height: 24px; background: var(--red); border-radius: 50%; font-size: 10px; font-weight: 700; color: white; display: flex; align-items: center; justify-content: center; }
+  .timeline-content { padding-top: 12px; }
+  .timeline-title { font-family: 'Russo One', sans-serif; font-weight: 700; font-size: 18px; color: white; margin-bottom: 6px; }
+  .timeline-desc { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; }
+  .timeline-days {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(230,57,70,0.15);
+    border: 1px solid rgba(230,57,70,0.3);
+    border-radius: 8px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #ff8a93;
+    margin-top: 10px;
+  }
+
+  /* ===== TESTIMONIALS ===== */
+  #testimonials { background: var(--light); }
+  .reviews-slider {
+    margin-top: 50px;
+    overflow: hidden;
+    position: relative;
+  }
+  .reviews-track {
+    display: flex;
+    gap: 24px;
+    animation: reviewsScroll 30s linear infinite;
+  }
+  .reviews-track:hover { animation-play-state: paused; }
+  @keyframes reviewsScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+  .review-card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    min-width: 320px;
+    max-width: 320px;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    flex-shrink: 0;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .review-card:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,0.1); }
+  .review-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .reviewer-avatar {
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+  }
+  .reviewer-name { font-family: 'Russo One', sans-serif; font-weight: 700; font-size: 15px; color: var(--navy); }
+  .reviewer-time { font-size: 11px; color: #8a9aaa; margin-top: 2px; }
+  .review-stars { color: #FFB800; font-size: 13px; margin-bottom: 12px; }
+  .review-text { font-size: 14px; color: #5a6a7a; line-height: 1.7; }
+  .review-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(37,211,102,0.1);
+    color: #16a34a;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    margin-top: 12px;
+    border: 1px solid rgba(37,211,102,0.2);
+  }
+  .reviews-fade {
+    position: absolute;
+    top: 0; bottom: 0; width: 120px;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .reviews-fade-left { left: 0; background: linear-gradient(90deg, var(--light), transparent); }
+  .reviews-fade-right { right: 0; background: linear-gradient(-90deg, var(--light), transparent); }
+
+  /* ===== FOOTER / MAP ===== */
+  #footer {
+    background: linear-gradient(180deg, var(--navy) 0%, #0d1b2a 100%);
+    padding: 80px;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+  .footer-logo { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+  .footer-logo-icon { width: 52px; height: 52px; background: var(--red); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 26px; }
+  .footer-logo-text { font-family: 'Russo One', sans-serif; font-weight: 800; font-size: 18px; color: white; }
+  .footer-logo-text span { display: block; font-size: 11px; color: rgba(255,255,255,0.4); font-weight: 400; letter-spacing: 2px; text-transform: uppercase; }
+  .footer-desc { font-size: 15px; color: rgba(255,255,255,0.45); line-height: 1.7; margin-bottom: 36px; max-width: 380px; }
+  .footer-contacts { display: flex; flex-direction: column; gap: 16px; }
+  .footer-contact-item { display: flex; align-items: center; gap: 14px; }
+  .contact-icon { width: 42px; height: 42px; background: rgba(255,255,255,0.06); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 18px; border: 1px solid rgba(255,255,255,0.08); flex-shrink: 0; }
+  .contact-label { font-size: 11px; color: rgba(255,255,255,0.3); text-transform: uppercase; letter-spacing: 1px; }
+  .contact-value { font-size: 15px; color: rgba(255,255,255,0.8); font-weight: 500; }
+
+  .map-container {
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    border: 1px solid rgba(255,255,255,0.08);
+    position: relative;
+  }
+  .map-placeholder {
+    width: 100%;
+    height: 350px;
+    background: linear-gradient(135deg, #1a2d4a, #0f1f33);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  .map-placeholder:hover { background: linear-gradient(135deg, #1f3555, #122030); }
+  .map-icon { font-size: 48px; }
+  .map-text { font-family: 'Russo One', sans-serif; font-weight: 700; font-size: 18px; color: white; }
+  .map-sub { font-size: 14px; color: rgba(255,255,255,0.4); }
+  .map-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--red);
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s;
+    margin-top: 8px;
+  }
+  .map-btn:hover { transform: scale(1.05); box-shadow: 0 8px 30px rgba(230,57,70,0.5); }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.06);
+    margin-top: 60px;
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.25); }
+  .footer-bottom a { color: rgba(255,255,255,0.4); font-size: 13px; text-decoration: none; transition: color 0.3s; }
+  .footer-bottom a:hover { color: var(--red); }
+
+  /* ===== STICKY MOBILE CTA ===== */
+  .sticky-cta {
+    position: fixed;
+    bottom: 24px;
+    z-index: 999;
+    display: flex;
+    gap: 12px;
+  }
+  .sticky-cta-left { left: 24px; }
+  .sticky-cta-right { right: 24px; }
+  .sticky-btn {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    text-decoration: none;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+    transition: all 0.3s;
+  }
+  .sticky-btn-call { background: var(--navy); }
+  .sticky-btn-wa { background: #25D366; }
+  .sticky-btn:hover { transform: scale(1.15); }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeInUp { 0% { opacity: 0; transform: translateY(30px); } 100% { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeInRight { 0% { opacity: 0; transform: translateX(40px); } 100% { opacity: 1; transform: translateX(0); } }
+
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .animate-on-scroll.visible { opacity: 1; transform: translateY(0); }
+
+  /* ===== MOBILE ===== */
+  @media (max-width: 900px) {
+    .section { padding: 70px 24px; }
+    #services-toggle { padding: 70px 24px; }
+    nav { width: calc(100% - 24px); top: 8px; padding: 14px 20px; }
+    .nav-links { display: none; }
+    .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 70px; left: 0; right: 0; background: rgba(29,53,87,0.98); border-radius: 16px; padding: 16px; backdrop-filter: blur(20px); }
+    .nav-links.open a { display: block; padding: 12px 16px; }
+    .hamburger { display: flex; }
+    #hero { grid-template-columns: 1fr; padding: 120px 24px 60px; gap: 40px; }
+    .hero-right { order: -1; }
+    .hero-car-visual { height: 280px; }
+    .hero-stats { max-width: 100%; }
+    .hero-stat-num { font-size: 20px; }
+    .why-grid { grid-template-columns: 1fr; }
+    .instructors-grid { grid-template-columns: 1fr; }
+    .pricing-grid { grid-template-columns: 1fr; }
+    .pricing-card.popular { transform: none; box-shadow: 0 20px 60px rgba(29,53,87,0.3); }
+    .pricing-card.popular.visible { transform: none; }
+    .pricing-card.popular:hover { transform: translateY(-8px); }
+    .footer-grid { grid-template-columns: 1fr; }
+    #footer { padding: 60px 24px; }
+    .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+    .hero-h1 { font-size: 38px; }
+    .instructor-card { flex-direction: column; }
+    .hero-glass-card { left: -10px; }
+    .hero-glass-card-2 { right: -10px; }
+  }
+
+  /* ===== CURSOR CUSTOM ===== */
+  @media (min-width: 900px) {
+    * { cursor: none !important; }
+    .custom-cursor {
+      position: fixed;
+      width: 12px; height: 12px;
+      background: var(--red);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 99999;
+      mix-blend-mode: normal;
+      transition: transform 0.1s ease;
+    }
+    .custom-cursor-ring {
+      position: fixed;
+      width: 36px; height: 36px;
+      border: 2px solid rgba(230,57,70,0.4);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 99998;
+      transition: all 0.15s ease;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="custom-cursor" id="cursor"></div>
+<div class="custom-cursor-ring" id="cursor-ring"></div>
+
+<!-- Scroll Progress -->
+<div id="scroll-road">
+  <div id="scroll-progress"></div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#" class="nav-logo" aria-label="Jagdish Motor Driving School">
+    <div class="nav-logo-icon">🏎</div>
+    <div class="nav-logo-text">Jagdish Driving<span>Motor School · Narhe</span></div>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="#why">Why Us</a>
+    <a href="#instructors">Instructors</a>
+    <a href="#services-toggle">Courses</a>
+    <a href="#rto-timeline">RTO</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#footer" class="btn-nav" aria-label="Book a trial lesson">Book Trial</a>
+  </div>
+  <div class="hamburger" id="hamburger" role="button" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" aria-label="Hero Section">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+
+  <div class="hero-left">
+    <div class="hero-badge">
+      <div class="badge-dot"></div>
+      <span>Pune's #1 Rated Driving School</span>
+    </div>
+    <h1 class="hero-h1">Drive with <span class="accent">Confidence,</span><br>Not Fear.</h1>
+    <p class="hero-sub">Join 5,000+ successful drivers in Narhe. Patient instructors, modern cars, and guaranteed RTO license support — stress-free.</p>
+    <div class="hero-ctas">
+      <a href="https://wa.me/919999999999?text=Hi!%20I%27d%20like%20to%20book%20a%20trial%20lesson%20at%20Jagdish%20Driving%20School" class="btn-whatsapp" aria-label="Book on WhatsApp">
+        <span>💬</span> Book on WhatsApp
+      </a>
+      <a href="tel:+919999999999" class="btn-outline" aria-label="Call us now">
+        <span>📞</span> Call Now
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">5,000<span>+</span></div>
+        <div class="hero-stat-label">Students Trained</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">4.9<span>★</span></div>
+        <div class="hero-stat-label">Google Rating</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">1,300<span>+</span></div>
+        <div class="hero-stat-label">5-Star Reviews</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-img-container">
+      <div class="hero-car-visual">
+        <div class="speed-lines">
+          <div class="speed-line" style="top:30%;width:40%;animation-delay:0s"></div>
+          <div class="speed-line" style="top:50%;width:60%;animation-delay:0.3s"></div>
+          <div class="speed-line" style="top:70%;width:35%;animation-delay:0.7s"></div>
+          <div class="speed-line" style="top:20%;width:50%;animation-delay:0.5s"></div>
+          <div class="speed-line" style="top:80%;width:45%;animation-delay:1s"></div>
+        </div>
+        <div class="car-road-scene">
+          <svg class="road-svg" viewBox="0 0 600 400" fill="none">
+            <path d="M0 350 Q150 300 300 280 Q450 260 600 240" stroke="rgba(255,255,255,0.1)" stroke-width="60" fill="none"/>
+            <path d="M0 350 Q150 300 300 280 Q450 260 600 240" stroke="rgba(255,255,255,0.06)" stroke-width="2" stroke-dasharray="20 15" fill="none"/>
+          </svg>
+          <div class="car-3d">🚗</div>
+        </div>
+      </div>
+      <div class="hero-glass-card">
+        <div class="glass-rating">
+          <div class="stars">★★★★★</div>
+          <div class="rating-num">4.9</div>
+        </div>
+        <div class="glass-sub">Based on 1,300+ Google Reviews</div>
+      </div>
+      <div class="hero-glass-card-2">
+        <div class="card2-num">15<span style="font-size:16px;color:rgba(255,255,255,0.9)">days</span></div>
+        <div class="card2-sub">To Your License</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div id="trust-bar" aria-label="Trust indicators">
+  <div class="marquee-track" aria-hidden="true">
+    <div class="marquee-item"><span class="marquee-star">★★★★★</span> 4.9/5 Stars on Google</div>
+    <div class="marquee-item"><span class="dot"></span> Patient & Expert Instructors</div>
+    <div class="marquee-item"><span class="dot"></span> RTO License Assistance</div>
+    <div class="marquee-item"><span class="dot"></span> Modern AC Cars</div>
+    <div class="marquee-item"><span class="dot"></span> Flexible Batch Timings</div>
+    <div class="marquee-item"><span class="dot"></span> 1,300+ Verified Reviews</div>
+    <div class="marquee-item"><span class="dot"></span> Near Zeal College, Narhe</div>
+    <div class="marquee-item"><span class="dot"></span> 5,000+ Drivers Trained</div>
+    <!-- duplicate for seamless loop -->
+    <div class="marquee-item"><span class="marquee-star">★★★★★</span> 4.9/5 Stars on Google</div>
+    <div class="marquee-item"><span class="dot"></span> Patient & Expert Instructors</div>
+    <div class="marquee-item"><span class="dot"></span> RTO License Assistance</div>
+    <div class="marquee-item"><span class="dot"></span> Modern AC Cars</div>
+    <div class="marquee-item"><span class="dot"></span> Flexible Batch Timings</div>
+    <div class="marquee-item"><span class="dot"></span> 1,300+ Verified Reviews</div>
+    <div class="marquee-item"><span class="dot"></span> Near Zeal College, Narhe</div>
+    <div class="marquee-item"><span class="dot"></span> 5,000+ Drivers Trained</div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<section id="why" class="section" aria-label="Why choose Jagdish Driving School">
+  <div class="animate-on-scroll">
+    <div class="section-tag">Why Choose Us</div>
+    <h2 class="section-title">The Jagdish<br>Advantage</h2>
+    <p class="section-sub">We don't just hand you a license — we build you into a road-ready, confident driver.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-cards">
+      <div class="why-card" aria-label="Confidence-first training">
+        <div class="why-icon">🎯</div>
+        <div>
+          <h3>Confidence-First Training</h3>
+          <p>Our curriculum is designed around your fear barriers. We go at your pace until you genuinely feel road-ready — never rushed.</p>
+        </div>
+      </div>
+      <div class="why-card" aria-label="End-to-end RTO support">
+        <div class="why-icon">📋</div>
+        <div>
+          <h3>End-to-End RTO Concierge</h3>
+          <p>From paperwork to test day, we handle the entire RTO process so you don't deal with bureaucratic stress.</p>
+        </div>
+      </div>
+      <div class="why-card" aria-label="Modern vehicles">
+        <div class="why-icon">🚗</div>
+        <div>
+          <h3>Modern Training Vehicles</h3>
+          <p>Learn on well-maintained, dual-brake AC cars with the latest safety features. No old clunkers.</p>
+        </div>
+      </div>
+      <div class="why-card" aria-label="Flexible scheduling">
+        <div class="why-icon">⏰</div>
+        <div>
+          <h3>Flexible Timings for All</h3>
+          <p>Early morning, evening, and weekend batches available. Perfect for college students and working professionals.</p>
+        </div>
+      </div>
+    </div>
+    <div class="why-visual">
+      <div class="big-stat">
+        <div class="big-stat-num">99<span>%</span></div>
+        <div class="big-stat-label">First-attempt RTO pass rate</div>
+      </div>
+      <div class="mini-stats">
+        <div class="mini-stat">
+          <div class="mini-stat-num">10<span>+</span></div>
+          <div class="mini-stat-label">Years Experience</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-num">4<span>+</span></div>
+          <div class="mini-stat-label">Training Vehicles</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-num">6<span>AM</span></div>
+          <div class="mini-stat-label">Earliest Batch</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-num">8<span>PM</span></div>
+          <div class="mini-stat-label">Latest Batch</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUCTORS -->
+<section id="instructors" class="section" aria-label="Meet our instructors">
+  <div class="animate-on-scroll">
+    <div class="section-tag" style="color:#ff8a93;">Our Instructors</div>
+    <h2 class="section-title">Meet the Experts<br>Behind Your License</h2>
+    <p class="section-sub">Hundreds of reviews mention them by name. That's because they're not just instructors — they're your confidence coaches.</p>
+  </div>
+  <div class="instructors-grid">
+    <div class="instructor-card" aria-label="Datta Sir - Head Instructor">
+      <div class="instructor-avatar avatar-datta">👨‍🏫</div>
+      <div>
+        <div class="instructor-name">Datta Sir</div>
+        <div class="instructor-role">Head Instructor · 12 Years Experience</div>
+        <p class="instructor-quote">"I've seen hundreds of students who were terrified on day one. By day three, they're parking smoothly. It's about trust, not just technique."</p>
+        <div class="instructor-tags">
+          <span class="tag">Extremely Patient</span>
+          <span class="tag">4-Wheeler Expert</span>
+          <span class="tag">RTO Coach</span>
+          <span class="tag">Hindi & Marathi</span>
+        </div>
+      </div>
+    </div>
+    <div class="instructor-card" style="transition-delay:0.15s" aria-label="Arjun Sir - Senior Instructor">
+      <div class="instructor-avatar avatar-arjun">👨‍🎓</div>
+      <div>
+        <div class="instructor-name">Arjun Sir</div>
+        <div class="instructor-role">Senior Instructor · 8 Years Experience</div>
+        <p class="instructor-quote">"Driving is a life skill. My goal is not just to help you pass the test — it's to make sure you drive safely for the rest of your life."</p>
+        <div class="instructor-tags">
+          <span class="tag">Safety-First</span>
+          <span class="tag">Highway Driving</span>
+          <span class="tag">Night Driving</span>
+          <span class="tag">English & Hindi</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES / PRICING TOGGLE -->
+<section id="services-toggle" aria-label="Our courses and pricing">
+  <div class="animate-on-scroll" style="text-align:center;margin-bottom:20px">
+    <div class="section-tag" style="justify-content:center">Our Courses</div>
+    <h2 class="section-title" style="text-align:center">Pick Your Path</h2>
+  </div>
+
+  <div class="toggle-container" role="group" aria-label="Filter courses by goal">
+    <span class="toggle-label active" id="label-beginner">I'm a Total Beginner</span>
+    <div class="toggle-switch" id="toggle" role="switch" aria-checked="false" tabindex="0" aria-label="Toggle between beginner and license-only courses" onclick="toggleContent()">
+      <div class="toggle-thumb"></div>
+    </div>
+    <span class="toggle-label" id="label-license">I Just Need a License</span>
+  </div>
+
+  <!-- Beginner Content -->
+  <div class="services-content active" id="content-beginner">
+    <div class="pricing-grid">
+      <div class="pricing-card animate-on-scroll" aria-label="Basic course">
+        <div class="plan-icon">🚙</div>
+        <div class="plan-name">Basic Course</div>
+        <div class="plan-duration">15 Days Program</div>
+        <div class="plan-price">₹<span>4,500</span></div>
+        <div class="plan-price-sub">All inclusive · No hidden fees</div>
+        <ul class="plan-features">
+          <li><span class="feature-check">✓</span> 15 one-hour sessions</li>
+          <li><span class="feature-check">✓</span> Learner's license guidance</li>
+          <li><span class="feature-check">✓</span> City road training</li>
+          <li><span class="feature-check">✓</span> Basic parking & reversing</li>
+          <li><span class="feature-check">✓</span> Traffic rules refresher</li>
+        </ul>
+        <a href="https://wa.me/919999999999?text=I%27d%20like%20the%20Basic%20Course" class="btn-plan btn-plan-outline" aria-label="Enroll in Basic Course">Enroll Now →</a>
+      </div>
+      <div class="pricing-card popular animate-on-scroll" style="transition-delay:0.1s" aria-label="Premium Professional Course">
+        <div class="popular-badge">Most Popular</div>
+        <div class="plan-icon">⭐</div>
+        <div class="plan-name">Professional Course</div>
+        <div class="plan-duration">21 Days Program</div>
+        <div class="plan-price">₹<span>6,500</span></div>
+        <div class="plan-price-sub">Includes RTO license support</div>
+        <ul class="plan-features">
+          <li><span class="feature-check">✓</span> 21 one-hour sessions</li>
+          <li><span class="feature-check">✓</span> Full RTO concierge service</li>
+          <li><span class="feature-check">✓</span> Highway & night driving</li>
+          <li><span class="feature-check">✓</span> Parallel & angle parking</li>
+          <li><span class="feature-check">✓</span> Test prep & mock test</li>
+          <li><span class="feature-check">✓</span> 1 free revision session</li>
+        </ul>
+        <a href="https://wa.me/919999999999?text=I%27d%20like%20the%20Professional%20Course" class="btn-plan btn-plan-solid" aria-label="Enroll in Professional Course">Enroll Now →</a>
+      </div>
+      <div class="pricing-card animate-on-scroll" style="transition-delay:0.2s" aria-label="Weekend Batch Course">
+        <div class="plan-icon">📅</div>
+        <div class="plan-name">Weekend Batch</div>
+        <div class="plan-duration">6 Weekends Program</div>
+        <div class="plan-price">₹<span>5,500</span></div>
+        <div class="plan-price-sub">Sat & Sun only · Flexible</div>
+        <ul class="plan-features">
+          <li><span class="feature-check">✓</span> 12 two-hour sessions</li>
+          <li><span class="feature-check">✓</span> Morning & evening slots</li>
+          <li><span class="feature-check">✓</span> Ideal for professionals</li>
+          <li><span class="feature-check">✓</span> No weekday leave needed</li>
+          <li><span class="feature-check">✓</span> License support included</li>
+        </ul>
+        <a href="https://wa.me/919999999999?text=I%27d%20like%20the%20Weekend%20Batch" class="btn-plan btn-plan-outline" aria-label="Enroll in Weekend Batch">Enroll Now →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- License Content -->
+  <div class="services-content" id="content-license">
+    <div class="pricing-grid">
+      <div class="pricing-card animate-on-scroll" aria-label="RTO License Only">
+        <div class="plan-icon">📄</div>
+        <div class="plan-name">RTO License Only</div>
+        <div class="plan-duration">Concierge Service</div>
+        <div class="plan-price">₹<span>2,500</span></div>
+        <div class="plan-price-sub">Paperwork to license in hand</div>
+        <ul class="plan-features">
+          <li><span class="feature-check">✓</span> Document preparation</li>
+          <li><span class="feature-check">✓</span> RTO appointment booking</li>
+          <li><span class="feature-check">✓</span> Test day accompaniment</li>
+          <li><span class="feature-check">✓</span> Permanent license follow-up</li>
+        </ul>
+        <a href="https://wa.me/919999999999?text=I%20need%20RTO%20License%20Only%20service" class="btn-plan btn-plan-outline" aria-label="Book RTO License Only">Book Now →</a>
+      </div>
+      <div class="pricing-card popular animate-on-scroll" style="transition-delay:0.1s" aria-label="Refresher Course">
+        <div class="popular-badge">Best Value</div>
+        <div class="plan-icon">🔄</div>
+        <div class="plan-name">Refresher Course</div>
+        <div class="plan-duration">5-Day Intensive</div>
+        <div class="plan-price">₹<span>2,800</span></div>
+        <div class="plan-price-sub">For lapsed or nervous drivers</div>
+        <ul class="plan-features">
+          <li><span class="feature-check">✓</span> 5 one-hour sessions</li>
+          <li><span class="feature-check">✓</span> Confidence re-building</li>
+          <li><span class="feature-check">✓</span> Parking practice</li>
+          <li><span class="feature-check">✓</span> Traffic navigation</li>
+          <li><span class="feature-check">✓</span> License renewal guidance</li>
+        </ul>
+        <a href="https://wa.me/919999999999?text=I%20need%20a%20Refresher%20Course" class="btn-plan btn-plan-solid" aria-label="Book Refresher Course">Book Now →</a>
+      </div>
+      <div class="pricing-card animate-on-scroll" style="transition-delay:0.2s" aria-label="Test Prep Package">
+        <div class="plan-icon">🎯</div>
+        <div class="plan-name">Test Prep Pack</div>
+        <div class="plan-duration">2-Day Package</div>
+        <div class="plan-price">₹<span>1,200</span></div>
+        <div class="plan-price-sub">Pre-exam confidence boost</div>
+        <ul class="plan-features">
+          <li><span class="feature-check">✓</span> 2 mock test sessions</li>
+          <li><span class="feature-check">✓</span> RTO route training</li>
+          <li><span class="feature-check">✓</span> Examiner tips & tricks</li>
+          <li><span class="feature-check">✓</span> Pass guarantee or refund</li>
+        </ul>
+        <a href="https://wa.me/919999999999?text=I%20need%20the%20Test%20Prep%20Package" class="btn-plan btn-plan-outline" aria-label="Book Test Prep Package">Book Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RTO TIMELINE -->
+<section id="rto-timeline" class="section" aria-label="RTO License Process">
+  <div class="animate-on-scroll">
+    <div class="section-tag" style="color:#ff8a93">RTO Process</div>
+    <h2 class="section-title">From Zero to License —<br>We Handle Everything</h2>
+    <p class="section-sub">Our end-to-end RTO concierge turns a stressful process into a smooth, predictable journey.</p>
+  </div>
+  <div class="timeline" style="margin-top:60px">
+    <div class="timeline-line"></div>
+    <div class="timeline-progress" id="timeline-progress"></div>
+    <div class="timeline-item" style="transition-delay:0s">
+      <div class="timeline-dot"><span>📋</span><span class="timeline-step">1</span></div>
+      <div class="timeline-content">
+        <div class="timeline-title">Document Collection</div>
+        <div class="timeline-desc">We collect Aadhar, passport photo, address proof, and all required documents. We tell you exactly what's needed — no confusion.</div>
+        <div class="timeline-days">⏱ Day 1</div>
+      </div>
+    </div>
+    <div class="timeline-item" style="transition-delay:0.1s">
+      <div class="timeline-dot"><span>🪪</span><span class="timeline-step">2</span></div>
+      <div class="timeline-content">
+        <div class="timeline-title">Apply for Learner's License</div>
+        <div class="timeline-desc">We submit your LL application online, book the slot, and prep you with the exact questions asked at Swargate RTO.</div>
+        <div class="timeline-days">⏱ Days 2–5</div>
+      </div>
+    </div>
+    <div class="timeline-item" style="transition-delay:0.2s">
+      <div class="timeline-dot"><span>🚗</span><span class="timeline-step">3</span></div>
+      <div class="timeline-content">
+        <div class="timeline-title">Practical Training Begins</div>
+        <div class="timeline-desc">Learn on real Pune roads. Your instructor adapts to your pace. Fearful students always say "I wish I'd started sooner."</div>
+        <div class="timeline-days">⏱ Days 5–25</div>
+      </div>
+    </div>
+    <div class="timeline-item" style="transition-delay:0.3s">
+      <div class="timeline-dot"><span>🎯</span><span class="timeline-step">4</span></div>
+      <div class="timeline-content">
+        <div class="timeline-title">Driving Test Preparation</div>
+        <div class="timeline-desc">Mock test at the actual RTO ground. We know the examiner's checklist. 99% of our students pass on the first attempt.</div>
+        <div class="timeline-days">⏱ Day 26–28</div>
+      </div>
+    </div>
+    <div class="timeline-item" style="transition-delay:0.4s">
+      <div class="timeline-dot"><span>🏆</span><span class="timeline-step">5</span></div>
+      <div class="timeline-content">
+        <div class="timeline-title">Permanent License in Hand</div>
+        <div class="timeline-desc">Receive your permanent driving license. We follow up until it's physically in your hands. No loose ends.</div>
+        <div class="timeline-days">⏱ Day 30–45</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section" aria-label="Student reviews and testimonials">
+  <div class="animate-on-scroll">
+    <div class="section-tag">Student Reviews</div>
+    <h2 class="section-title">1,300+ Students<br>Can't Be Wrong</h2>
+    <p class="section-sub">Real reviews from real students — mentioning the patience, confidence, and care that makes us different.</p>
+  </div>
+
+  <div class="reviews-slider">
+    <div class="reviews-fade reviews-fade-left" aria-hidden="true"></div>
+    <div class="reviews-fade reviews-fade-right" aria-hidden="true"></div>
+    <div class="reviews-track" role="list">
+      <!-- Review Cards -->
+      <div class="review-card" role="listitem">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#667eea,#764ba2)">P</div>
+          <div>
+            <div class="reviewer-name">Priya Sharma</div>
+            <div class="reviewer-time">2 weeks ago · Google</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Datta Sir is incredibly patient. I was terrified of driving but he made me feel so comfortable. Got my license in 20 days. Highly recommend!</p>
+        <div class="review-badge">✓ Verified New</div>
+      </div>
+      <div class="review-card" role="listitem">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#f093fb,#f5576c)">R</div>
+          <div>
+            <div class="reviewer-name">Rahul Deshmukh</div>
+            <div class="reviewer-time">1 month ago · Google</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Arjun Sir is the best instructor I've ever seen. Very calm, explains everything clearly. Passed RTO test first attempt. 10/10!</p>
+        <div class="review-badge">✓ Verified New</div>
+      </div>
+      <div class="review-card" role="listitem">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">A</div>
+          <div>
+            <div class="reviewer-name">Ananya Joshi</div>
+            <div class="reviewer-time">3 weeks ago · Google</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">As a working professional, the evening batches were a lifesaver. Got my license without taking a single day off work. Amazing service!</p>
+        <div class="review-badge">✓ Verified New</div>
+      </div>
+      <div class="review-card" role="listitem">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">S</div>
+          <div>
+            <div class="reviewer-name">Suresh Patil</div>
+            <div class="reviewer-time">2 months ago · Google</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Best driving school near Zeal College. Datta Sir handled my RTO paperwork without me going to the RTO even once. Pure magic!</p>
+        <div class="review-badge">✓ Verified</div>
+      </div>
+      <div class="review-card" role="listitem">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#fa709a,#fee140)">M</div>
+          <div>
+            <div class="reviewer-name">Meghna Kulkarni</div>
+            <div class="reviewer-time">1 week ago · Google</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">I had failed my driving test at another school. Arjun Sir rebuilt my confidence in just 5 sessions. Passed my test comfortably!</p>
+        <div class="review-badge">✓ Verified New</div>
+      </div>
+      <div class="review-card" role="listitem">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb)">V</div>
+          <div>
+            <div class="reviewer-name">Vikram Bhosale</div>
+            <div class="reviewer-time">3 months ago · Google</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Never thought I'd enjoy learning to drive! Datta Sir made it fun, not stressful. The whole RTO process was handled professionally.</p>
+        <div class="review-badge">✓ Verified</div>
+      </div>
+      <!-- Duplicates for seamless loop -->
+      <div class="review-card" role="listitem" aria-hidden="true">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#667eea,#764ba2)">P</div>
+          <div><div class="reviewer-name">Priya Sharma</div><div class="reviewer-time">2 weeks ago · Google</div></div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Datta Sir is incredibly patient. I was terrified of driving but he made me feel so comfortable. Got my license in 20 days. Highly recommend!</p>
+        <div class="review-badge">✓ Verified New</div>
+      </div>
+      <div class="review-card" role="listitem" aria-hidden="true">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#f093fb,#f5576c)">R</div>
+          <div><div class="reviewer-name">Rahul Deshmukh</div><div class="reviewer-time">1 month ago · Google</div></div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Arjun Sir is the best instructor I've ever seen. Very calm, explains everything clearly. Passed RTO test first attempt. 10/10!</p>
+        <div class="review-badge">✓ Verified New</div>
+      </div>
+      <div class="review-card" role="listitem" aria-hidden="true">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">A</div>
+          <div><div class="reviewer-name">Ananya Joshi</div><div class="reviewer-time">3 weeks ago · Google</div></div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">As a working professional, the evening batches were a lifesaver. Got my license without taking a single day off work. Amazing service!</p>
+        <div class="review-badge">✓ Verified New</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / MAP -->
+<footer id="footer" aria-label="Contact and location information">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">
+        <div class="footer-logo-icon">🏎</div>
+        <div class="footer-logo-text">Jagdish Driving School<span>Narhe, Pune</span></div>
+      </div>
+      <p class="footer-desc">Pune's most trusted driving academy since 2010. Where fear becomes confidence, and confidence becomes freedom.</p>
+      <div class="footer-contacts">
+        <div class="footer-contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">Near Zeal College, Narhe, Pune – 411041</div>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Call / WhatsApp</div>
+            <div class="contact-value"><a href="tel:+919999999999" style="color:inherit;text-decoration:none">+91 99999 99999</a></div>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="contact-icon">⏰</div>
+          <div>
+            <div class="contact-label">Working Hours</div>
+            <div class="contact-value">Mon–Sat: 6:00 AM – 8:00 PM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="map-container">
+        <a href="https://www.google.com/maps/search/Jagdish+Motor+Driving+School+Narhe+Pune" target="_blank" rel="noopener" class="map-placeholder" aria-label="Open location in Google Maps">
+          <div class="map-icon">📍</div>
+          <div class="map-text">Jagdish Motor Driving School</div>
+          <div class="map-sub">Narhe, Pune — Near Zeal College</div>
+          <div class="map-btn">🗺 Open in Google Maps</div>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Jagdish Motor Driving School, Narhe, Pune. All Rights Reserved.</p>
+    <a href="https://wa.me/919999999999?text=Hi%20Jagdish%20Driving%20School!" aria-label="Contact on WhatsApp">WhatsApp Us →</a>
+  </div>
+</footer>
+
+<!-- Sticky Mobile CTA -->
+<a href="tel:+919999999999" class="sticky-cta sticky-cta-left" aria-label="Call us now">
+  <div class="sticky-btn sticky-btn-call">📞</div>
+</a>
+<a href="https://wa.me/919999999999?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20driving%20courses." class="sticky-cta sticky-cta-right" aria-label="WhatsApp us">
+  <div class="sticky-btn sticky-btn-wa">💬</div>
+</a>
+
+<script>
+  // === CURSOR ===
+  const cursor = document.getElementById('cursor');
+  const cursorRing = document.getElementById('cursor-ring');
+  if (cursor && cursorRing) {
+    document.addEventListener('mousemove', e => {
+      cursor.style.left = e.clientX - 6 + 'px';
+      cursor.style.top = e.clientY - 6 + 'px';
+      cursorRing.style.left = e.clientX - 18 + 'px';
+      cursorRing.style.top = e.clientY - 18 + 'px';
+    });
+    document.querySelectorAll('a,button,.toggle-switch,.pricing-card,.why-card,.instructor-card').forEach(el => {
+      el.addEventListener('mouseenter', () => { cursor.style.transform = 'scale(2)'; cursorRing.style.transform = 'scale(1.5)'; cursorRing.style.borderColor = 'rgba(230,57,70,0.8)'; });
+      el.addEventListener('mouseleave', () => { cursor.style.transform = 'scale(1)'; cursorRing.style.transform = 'scale(1)'; cursorRing.style.borderColor = 'rgba(230,57,70,0.4)'; });
+    });
+  }
+
+  // === SCROLL PROGRESS ===
+  const scrollProgress = document.getElementById('scroll-progress');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = (window.scrollY / h) * 100;
+    scrollProgress.style.width = pct + '%';
+  });
+
+  // === NAVBAR SCROLL ===
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // === HAMBURGER ===
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+
+  // === TOGGLE CONTENT ===
+  function toggleContent() {
+    const toggle = document.getElementById('toggle');
+    const beginner = document.getElementById('content-beginner');
+    const license = document.getElementById('content-license');
+    const labelB = document.getElementById('label-beginner');
+    const labelL = document.getElementById('label-license');
+    const isToggled = toggle.classList.toggle('toggled');
+    toggle.setAttribute('aria-checked', isToggled);
+    if (isToggled) {
+      beginner.classList.remove('active');
+      license.classList.add('active');
+      labelB.classList.remove('active');
+      labelL.classList.add('active');
+    } else {
+      license.classList.remove('active');
+      beginner.classList.add('active');
+      labelL.classList.remove('active');
+      labelB.classList.add('active');
+    }
+    // re-trigger animation
+    document.querySelectorAll('#content-license .pricing-card, #content-beginner .pricing-card').forEach(c => {
+      c.classList.remove('visible');
+    });
+    setTimeout(() => {
+      document.querySelectorAll('.services-content.active .pricing-card').forEach((c, i) => {
+        setTimeout(() => c.classList.add('visible'), i * 120);
+      });
+    }, 50);
+  }
+
+  // === INTERSECTION OBSERVER ===
+  const observerOptions = { threshold: 0.15, rootMargin: '0px 0px -40px 0px' };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.animate-on-scroll, .why-card, .why-visual, .instructor-card, .pricing-card, .timeline-item').forEach(el => {
+    observer.observe(el);
+  });
+
+  // Staggered why cards
+  document.querySelectorAll('.why-card').forEach((card, i) => {
+    card.style.transitionDelay = (i * 0.12) + 's';
+  });
+
+  // Timeline progress
+  const timelineProgressBar = document.getElementById('timeline-progress');
+  const timelineObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        timelineProgressBar.style.height = '100%';
+      }
+    });
+  }, { threshold: 0.3 });
+  const timeline = document.querySelector('.timeline');
+  if (timeline) timelineObserver.observe(timeline);
+
+  // keyboard toggle
+  document.getElementById('toggle').addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleContent(); }
+  });
+
+  // Smooth number counter animation
+  function animateCounter(el, target, suffix = '') {
+    let start = 0;
+    const duration = 2000;
+    const step = target / (duration / 16);
+    const timer = setInterval(() => {
+      start += step;
+      if (start >= target) { start = target; clearInterval(timer); }
+      el.textContent = Math.floor(start).toLocaleString() + suffix;
+    }, 16);
+  }
+  // Could hook this to intersection but keeping simple for now
+</script>
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DrivingSchool",
+  "name": "Jagdish Motor Driving School",
+  "description": "Pune's highest-rated driving school with 1300+ reviews. Patient instructors, modern cars, and end-to-end RTO support in Narhe.",
+  "url": "https://jagdishdrivingschool.com",
+  "telephone": "+919999999999",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Near Zeal College, Narhe",
+    "addressLocality": "Pune",
+    "addressRegion": "Maharashtra",
+    "postalCode": "411041",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "18.4620",
+    "longitude": "73.7784"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1300"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "06:00",
+      "closes": "20:00"
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
